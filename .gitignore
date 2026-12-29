@@ -1,0 +1,7 @@
+.env
+__pycache__/
+runs/
+calibration.json
+*.pyc
+.venv/
+*.mp4

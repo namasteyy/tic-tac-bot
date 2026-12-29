@@ -1,0 +1,9 @@
+# Cyberwave's official Python SDK (0.7.6 was current on 17 Dec 2026).
+# The [ml] / [camera] extras are not needed: frames come over REST and
+# models run in Cyberwave's cloud.
+cyberwave>=0.7.6
+numpy>=1.26
+pillow>=10.0
+# For scripts/make_video.py (demo video from a recorded run)
+imageio>=2.30
+imageio-ffmpeg>=0.5
